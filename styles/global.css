@@ -39,11 +39,14 @@ h1,h2,h3{
     font: inherit;
     color: inherit;
 }
-
-/* Utility-First */
-.grid{
-    display: grid;   
+.container{
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 32px;
 }
-.grid-flow-col{
-    grid-auto-flow: column;
+img{
+    max-width: 100%;
+}
+main{
+    margin-top: 40px;
 }
